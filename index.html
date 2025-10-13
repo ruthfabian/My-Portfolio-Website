@@ -22,21 +22,26 @@
     <nav class="nav">
       <ul class="nav-list">
         <li class="nav-item"> <a href="#home" class="nav-link">Home</a> </li>
-        <li class="nav-item"> <a href="#" class="nav-link">My Services</a> </li>
-        <li class="nav-item"> <a href="#" class="nav-link">About Me</a> </li>
-        <li class="nav-item"> <a href="#" class="nav-link">My Work</a> </li>
+        <li class="nav-item"> <a href="#services" class="nav-link">My Services</a> </li>
+        <li class="nav-item"> <a href="#about" class="nav-link">About Me</a> </li>
+        <li class="nav-item"> <a href="#work" class="nav-link">My Work</a> </li>
       </ul>
     </nav>
   </header>
 
   <!---Intoduction-->
   <section class="intro" id="home">
-    <h1 class="into-title">
-      Hi, I am <strong>Ruth Fabian</strong>
-    </h1>
+    <img src="img/ruth.jpg" alt="Ruth's Picture" id="intro-pic">
 
-    <p class="into-subtitle">Frontend Dev</p>
-    <img src="img/ruth.jpg" alt="Ruth's Picture">
+    <div id="intro-text">
+        <h1 class="into-title">
+         Hi, I am <strong>Ruth Fabian</strong> 
+        </h1>         
+        <p class="into-subtitle">A Frontend Developer passionate about building clean and functional Websites.
+          I bring ideas to life with clean code and beautiful interfaces
+         </p>
+    </div>
+    
   </section>
    
   <!---My Services-->
@@ -65,12 +70,12 @@
 
    <!---About Me-->
    <section class="about-me" id="about">
-    <h2 class="about_title">Who I Am</h2>
+    <h2 class="about_title">About Me</h2>
     <p class="about_subtitle">Developer based in Nigeria</p>
 
     <div class="about-me_body">
       <p></p>
-      <p></p>
+      <p>When I'm not coding, you can find me cooking meals, attending events or watching movies.</p>
     </div>
 
     <img src="img/mypicture.jpg" alt="Ruth Standing In Front of a car">
@@ -83,21 +88,85 @@
 
       <div class="portfolio">
         <!---Porfolio Item 01-->
-        <a href="#" class="portfolio_item">
+        <div class="portfolio-child">
           <img src="img/portfolio-01.jpg" alt="" class="portfolio_image">
-        </a>
+          <div class="portfolio_work">
+            <h3>Student Grading System</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet adipisci voluptatibus facere animi voluptate distinctio quibusdam non officia, or.</p>
+            <h5>HTML + CSS + JS</h5>
+            <div class="portfolio_links">
+              <ul>               
+                <li><a href="https://github.com/ruthfabian/Student-Grading-System">Code <i class="fa-brands fa-square-github"></i></a></li>
+                <li><a href="https://student-grading-system-six.vercel.app/">View Site <i class="fa-brands fa-square-github"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>  
+  
         <!---Porfolio Item 02-->
-        <a href="#" class="portfolio_item">
+        <div class="portfolio-child">
           <img src="img/portfolio-01.jpg" alt="" class="portfolio_image">
-        </a>
+          <div class="portfolio_work">
+            <h3>BeauteCrate</h3>
+            <p>An E-commerce website for beauty products built by me and a group of other student developers at SheCodeAfrica.</p>
+            <h5>HTML + CSS + JS + Local Storage</h5>
+            <div class="portfolio_links">
+               <ul>               
+                <li><a href="#">Code <i class="fa-brands fa-square-github"></i></a></li>
+                <li><a href="#">View Site <i class="fa-brands fa-square-github"></i></a></li>
+              </ul>
+            </div>
+          </div>
+ 
+        </div>
+        
         <!---Porfolio Item 03-->
-        <a href="#" class="portfolio_item">
+        <div class="portfolio-child">
           <img src="img/portfolio-01.jpg" alt="" class="portfolio_image">
-        </a>
+          <div class="portfolio_work">
+            <h3>Password Generator</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet adipisci voluptatibus facere animi voluptate distinctio quibusdam non officia, or.</p>
+            <h5>HTML + CSS + JS</h5>
+            <div class="portfolio_links">
+              <ul>               
+                <li><a href="https://github.com/ruthfabian/Password-Generator">Code <i class="fa-brands fa-square-github"></i></a></li>
+                <li><a href="https://password-generator-theta-umber.vercel.app/">View Site <i class="fa-brands fa-square-github"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
         <!---Porfolio Item 04-->
-        <a href="#" class="portfolio_item">
+        <div class="portfolio-child">
           <img src="img/portfolio-01.jpg" alt="" class="portfolio_image">
-        </a>
+          <div class="portfolio_work">
+            <h3>Basketball Scoreboard</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet adipisci voluptatibus facere animi voluptate distinctio quibusdam non officia, or.</p>
+            <h5>HTML + CSS + JS</h5>
+            <div class="portfolio_links">
+              <ul>
+                <li><a href="https://github.com/ruthfabian/Basketball-Scoreboard">Code <i class="fa-brands fa-square-github"></i></a></li>
+                <li><a href="https://basketball-scoreboard-eight-khaki.vercel.app/">View Site <i class="fa-brands fa-square-github"></i></a></li>
+               </ul>
+            </div>
+          </div>
+        </div>
+
+         <!---Porfolio Item 05-->
+        <div class="portfolio-child">
+          <img src="img/portfolio-01.jpg" alt="" class="portfolio_image">
+          <div class="portfolio_work">
+            <h3>Hometown Homepage</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet adipisci voluptatibus facere animi voluptate distinctio quibusdam non officia, or.</p>
+            <h5>HTML + CSS</h5>
+            <div class="portfolio_links">
+              <ul>               
+                <li><a href="https://github.com/ruthfabian/Scrim-Hometown-Homepage">Code <i class="fa-brands fa-square-github"></i></a></li>
+                <li><a href="https://scrim-hometown-homepage.vercel.app/">View Site <i class="fa-brands fa-square-github"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
